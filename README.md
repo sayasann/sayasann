@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**sayasann/sayasann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student passionate about backend development and system design.
 
-Here are some ideas to get you started:
+## 🎯 Focus Areas
+- Backend Development & Microservices Architecture
+- System Design & Scalability
+- Database Design & Optimization
+- DevOps & Containerization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Stack
+
+**Programming Languages**
+- Java (Spring Boot, Spring Framework)
+- Python (FastAPI, Flask, Django)
+- C#
+- C
+  
+
+**Databases & Caching**
+- Microsoft SQL Server (MSSQL)
+- Redis (Caching, Session Management)
+
+**Message Brokers & Event Systems**
+- RabbitMQ (Message Queue, AMQP, Pub/Sub patterns)
+- MQTT (IoT messaging, Pub/Sub protocol)
+- Event-driven Architecture
+- Asynchronous Communication Patterns
+
+**DevOps & Tools**
+- Docker (Containerization)
+- Git (Version Control)
+- Postman (API Testing)
+
+**Key Concepts**
+- RESTful API Design
+- Microservices Architecture
+- Database Normalization
+- Caching Strategies
+- API Performance Optimization
+
+## 🌟 What I'm Interested In
+- Building scalable backend systems
+- Designing robust software architectures
+- System performance optimization
+- Clean code practices
+- Cloud-native development
+
+
+
+
+
+**"Code is poetry, but architecture is literature."**
