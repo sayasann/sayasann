@@ -21,13 +21,13 @@ I'm a Computer Engineering student passionate about backend development and syst
 
 **Databases & Caching**
 - Microsoft SQL Server (MSSQL)
+- PostgreSQL
 - Redis (Caching, Session Management)
 
 **Message Brokers & Event Systems**
 - RabbitMQ (Message Queue, AMQP, Pub/Sub patterns)
 - MQTT (IoT messaging, Pub/Sub protocol)
 - Event-driven Architecture
-- Asynchronous Communication Patterns
 
 **DevOps & Tools**
 - Docker (Containerization)
