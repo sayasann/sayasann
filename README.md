@@ -1,55 +1,15 @@
-# Hi there 👋
+# Hey there 👋
 
-I'm a Computer Engineering student passionate about backend development and system design.
+I'm a developer who likes to experiment.
+With AI moving this fast, I've stopped trying to master one stack.
+I'd rather adapt quickly, try new tools as they come out, and keep shipping.
+
+What I'm into right now:
+- 🔌 IoT: connecting physical devices to the web
+- 🤖 Using AI tools in my everyday work
+- 🧪 Small side projects and quick prototypes
+
+Feel free to look around. Most of what's here is me learning out loud.
 
 **→ Portfolio: [sayasann.github.io](https://sayasann.github.io)**
 
-## 🎯 Focus Areas
-- Backend Development & Microservices Architecture
-- System Design & Scalability
-- Database Design & Optimization
-- DevOps & Containerization
-
-## 💻 Technical Stack
-
-**Programming Languages**
-- Java (Spring Boot, Spring Framework)
-- Python (FastAPI, Flask, Django)
-- C#
-- C
-  
-
-**Databases & Caching**
-- Microsoft SQL Server (MSSQL)
-- PostgreSQL
-- Redis (Caching, Session Management)
-
-**Message Brokers & Event Systems**
-- RabbitMQ (Message Queue, AMQP, Pub/Sub patterns)
-- MQTT (IoT messaging, Pub/Sub protocol)
-- Event-driven Architecture
-
-**DevOps & Tools**
-- Docker (Containerization)
-- Git (Version Control)
-- Postman (API Testing)
-
-**Key Concepts**
-- RESTful API Design
-- Microservices Architecture
-- Database Normalization
-- Caching Strategies
-- API Performance Optimization
-
-## 🌟 What I'm Interested In
-- Building scalable backend systems
-- Designing robust software architectures
-- System performance optimization
-- Clean code practices
-- Cloud-native development
-
-
-
-
-
-**"Code is poetry, but architecture is literature."**
