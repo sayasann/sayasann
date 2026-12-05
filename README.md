@@ -13,3 +13,5 @@ Feel free to look around. Most of what's here is me learning out loud.
 
 **→ Portfolio: [sayasann.github.io](https://sayasann.github.io)**
 ![snake gif](https://github.com/sayasann/sayasann/blob/output/github-snake-dark.svg)
+
+![](./profile-3d-contrib/profile-night-rainbow.svg)
